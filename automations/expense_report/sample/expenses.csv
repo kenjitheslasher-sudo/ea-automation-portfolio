@@ -1,0 +1,8 @@
+date,merchant,amount,currency,receipt
+2027-01-04,Example Airlines,642.00,USD,yes
+2027-01-04,City Taxi,38.50,EUR,no
+2027-01-04,Hotel Linden,310.00,EUR,yes
+2027-01-05,Corner Cafe,12.40,EUR,no
+2027-01-05,Bistro Nord,64.00,EUR,yes
+2027-01-05,Bistro Nord,64.00,EUR,yes
+2027-01-06,Paper & Post,18.90,EUR,yes

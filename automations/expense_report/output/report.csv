@@ -1,0 +1,8 @@
+date,merchant,amount,currency,receipt,category,amount_converted,flags
+2027-01-04,Example Airlines,642.00,USD,yes,Flights,642.00,
+2027-01-04,City Taxi,38.50,EUR,no,Ground transport,42.35,receipt missing
+2027-01-04,Hotel Linden,310.00,EUR,yes,Hotels,341.00,over the 300 USD limit
+2027-01-05,Corner Cafe,12.40,EUR,no,Meals,13.64,
+2027-01-05,Bistro Nord,64.00,EUR,yes,Meals,70.40,
+2027-01-05,Bistro Nord,64.00,EUR,yes,Meals,70.40,possible duplicate
+2027-01-06,Paper & Post,18.90,EUR,yes,Uncategorised,20.79,needs a category

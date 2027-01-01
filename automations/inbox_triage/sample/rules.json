@@ -1,0 +1,12 @@
+{
+  "executive": "Maya Torres",
+  "assistant": "Sam Rivera",
+  "vip_senders": ["d.okafor@example.com", "lena.fischer@example.org"],
+  "urgent_phrases": ["urgent", "today", "by end of day", "asap", "deadline"],
+  "decision_phrases": ["approve", "approval", "sign off", "decide", "your decision"],
+  "bulk_phrases": ["unsubscribe", "view in browser"],
+  "delegate_to": {
+    "Priya Shah (Finance)": ["invoice", "payment", "purchase order"],
+    "Tom Becker (IT)": ["password", "laptop", "access request"]
+  }
+}

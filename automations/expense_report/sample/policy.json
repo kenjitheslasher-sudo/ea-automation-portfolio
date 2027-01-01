@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "rates": {"USD": "1", "EUR": "1.10", "GBP": "1.25"},
+  "receipt_required_from": "25",
+  "limits": {"Meals": "75", "Hotels": "300"},
+  "categories": {
+    "Flights": ["airlines", "airways"],
+    "Hotels": ["hotel", "inn"],
+    "Meals": ["cafe", "bistro", "restaurant"],
+    "Ground transport": ["taxi", "rail"]
+  }
+}

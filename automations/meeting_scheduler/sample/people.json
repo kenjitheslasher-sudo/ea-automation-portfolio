@@ -1,0 +1,7 @@
+{
+  "people": [
+    {"name": "Maya Torres", "timezone": "America/New_York", "work_start": "08:00", "work_end": "18:00", "calendar": "maya.ics"},
+    {"name": "Lena Fischer", "timezone": "Europe/Berlin", "work_start": "09:00", "work_end": "18:00", "calendar": "lena.ics"},
+    {"name": "Omar Haddad", "timezone": "America/Chicago", "work_start": "08:00", "work_end": "17:00", "calendar": "omar.ics"}
+  ]
+}
