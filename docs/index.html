@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kevin Klyde Mata</title>
+<meta name="claude:search" content="A one-page portfolio website for Kevin Klyde Mata, who offers executive assistant and operations support to CEOs and business owners. It shows example results from five automations: a daily brief, inbox triage, meeting scheduling, meeting follow-up and expense checks, with contact links. White and green, with a timeline of a working day at the top. Also called a landing page or personal site.">
+<meta name="description" content="Executive assistant and operations support for CEOs and business owners, with working examples.">
+<meta property="og:title" content="Kevin Klyde Mata: executive assistant and operations support">
+<meta property="og:description" content="See how I handle a CEO's calendar, inbox, meetings and expenses, with working examples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#eef7f1);--soft:light-dark(#4c5551,#a9bbb1);--mist:light-dark(#eafaf2,#0e2218);--line:light-dark(#cfdcd5,#274335);--green:light-dark(#00a862,#0b7a4b);--mark:light-dark(#007a47,#4fd69a);--warn:light-dark(#b3261e,#ff9a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px);max-width:22ch}h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:24px}
+p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+header,section,footer{padding:clamp(36px,5vw,68px) max(5vw,16px,calc((100vw - 1160px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(28px,4vw,52px)}
+nav b{margin-right:auto;font:600 18px "Space Grotesk",sans-serif}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+header{padding-top:16px;padding-bottom:36px}
+.lead{max-width:58ch;font-size:19px;margin:18px 0 24px;color:var(--soft)}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}.btn:hover{opacity:.85}
+.day{background:#006b40;color:#fff;padding-block:clamp(28px,4vw,48px)}
+.day h2{font-size:26px;margin-bottom:6px}.day>p{max-width:64ch}
+.rows{margin:24px 0 20px}
+.rows li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:center;padding:7px 0;border-top:1px solid #ffffff40}
+.rows small{display:block;font-size:14px;opacity:.9}
+.track{position:relative;height:30px}
+.track i{position:absolute;inset-block:0;border-radius:4px;background:#fff}
+.track .free{background:#ffffff38}.track .clash{background:#ffd84d}
+.scale{display:flex;justify-content:space-between;margin-left:246px;font-size:13px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 32px}
+.notes b{color:#ffd84d}
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 56px;padding:36px 0;border-top:1px solid var(--line)}
+.job:first-of-type{margin-top:28px}.job p{margin-top:12px;color:var(--soft)}
+.out{background:var(--mist);border-radius:8px;padding:8px 22px}
+.out li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}.out li:first-child{border:0}
+.out small{grid-column:1/-1;font-size:14px;color:var(--soft)}.out em{font-style:normal;font-weight:600;color:var(--mark)}.out .bad{color:var(--warn)}
+.how{background:var(--mist)}
+.how ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px 48px;margin-top:28px}.how h3{font-size:21px;margin-bottom:8px}
+.contact{background:#006b40;color:#fff}.contact>p{max-width:56ch;margin:14px 0 28px;font-size:19px}
+.contact a:focus-visible{outline-color:#fff}
+.contact ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}
+.contact li a{display:block;padding:14px 0;border-top:1px solid #ffffff59;text-decoration:none;font-size:19px;font-weight:500;overflow-wrap:anywhere}.contact li a:hover{text-decoration:underline}
+.contact small{display:block;font-size:14px;font-weight:400}
+footer{padding-block:24px;font-size:15px;color:var(--soft)}
+@media(max-width:640px){nav b{width:100%}.rows li{grid-template-columns:minmax(0,1fr);gap:6px}.track{height:20px}.scale{margin-left:0}.job{grid-template-columns:minmax(0,1fr)}.out{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav><b>Kevin Klyde Mata</b><a href="#examples">Examples</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
+  <h1>Executive assistant and operations support for CEOs and business owners</h1>
+  <p class="lead">I organise calendars, inboxes, meetings and expenses, and build simple automations for the repetitive parts, so you can spend your time running the business.</p>
+  <a class="btn" href="#contact">Talk to me</a>
+</header>
+
+<section class="day" aria-labelledby="day">
+  <h2 id="day">A CEO's Tuesday, checked before it starts</h2>
+  <p>My daily brief puts meetings, focus time and tasks on one page, and points out problems while there is still time to fix them. This is a sample day.</p>
+  <ul class="rows">
+    <li><span>Investor call<small>10:00–11:00, Zoom</small></span><span class="track"><i style="left:11.1%;width:11.1%"></i></span></li>
+    <li><span>Lease review<small>10:30–11:00, double-booked</small></span><span class="track"><i class="clash" style="left:16.7%;width:5.6%"></i></span></li>
+    <li><span>Lunch with Daniel Okafor<small>12:30–13:30, Harbor Grill</small></span><span class="track"><i style="left:38.9%;width:11.1%"></i></span></li>
+    <li><span>Site visit<small>13:45–14:45, Pier 9 Office</small></span><span class="track"><i class="clash" style="left:52.8%;width:11.1%"></i></span></li>
+    <li><span>Focus time<small>09:00, 11:00 and 14:45</small></span><span class="track"><i class="free" style="left:0;width:11.1%"></i><i class="free" style="left:22.2%;width:16.7%"></i><i class="free" style="left:63.9%;width:36.1%"></i></span></li>
+  </ul>
+  <div class="scale" aria-hidden="true"><span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span></div>
+  <div class="notes" style="margin-top:20px">
+    <p><b>Conflict:</b> the investor call overlaps the lease review.</p>
+    <p><b>Travel:</b> only 15 minutes to get from lunch to the site visit.</p>
+    <p><b>Overdue:</b> the Berlin hotel still needs confirming.</p>
+  </div>
+</section>
+
+<section id="examples">
+  <h2>Four more jobs I can take off your desk</h2>
+  <p style="margin-top:12px;max-width:62ch">Each example is a real result from a tool in this portfolio. The people, companies and figures are fictional.</p>
+
+  <article class="job">
+    <div><h3>Know which emails need you</h3><p>Important messages get buried under invoices and newsletters. I sort the inbox, explain why each email matters, and prepare replies for approval.</p></div>
+    <ul class="out">
+      <li><span>Partnership contract</span><em>Needs a decision</em><small>From a key contact, asking for sign-off</small></li>
+      <li><span>Office lease renewal</span><em>Needs a decision</em><small>Approval needed by end of day</small></li>
+      <li><span>Board deck for Thursday</span><em>Reply today</em><small>From a key contact</small></li>
+      <li><span>Invoice 2041</span><em>For Finance</em><small>You don't need to see it</small></li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Book meetings across time zones</h3><p>Finding one time for three people in three cities can take days of email. I compare calendars and working hours, then offer times that suit everyone.</p></div>
+    <ul class="out">
+      <li><span>Friday 15 January</span><em>Best option</em><small>10:30 New York, 16:30 Berlin, 09:30 Chicago</small></li>
+      <li><span>Tuesday 12 January</span><small>11:00 New York, 17:00 Berlin, 10:00 Chicago</small></li>
+      <li><span>Wednesday 13 January</span><small>11:00 New York, 17:00 Berlin, 10:00 Chicago</small></li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Turn meetings into finished work</h3><p>Decisions are easy to forget once the call ends. I turn the notes into a follow-up email and a task list, and chase anything with no owner or date.</p></div>
+    <ul class="out">
+      <li><span>Send the pilot budget</span><em>Fri 15 Jan</em><small>Priya</small></li>
+      <li><span>Book the next check-in</span><em>Tue 19 Jan</em><small class="bad">Owner to confirm</small></li>
+      <li><span>Share the final contract</span><em>Wed 20 Jan</em><small>Lena</small></li>
+      <li><span>List three agency options</span><em class="bad">Date to confirm</em><small>Omar</small></li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Catch expense mistakes early</h3><p>Trip costs arrive in several currencies with receipts missing. I put them in one report and fix the problems before they reach your accountant. This one found 4 items to check out of 7.</p></div>
+    <ul class="out">
+      <li><span>City Taxi</span><em>$42.35</em><small class="bad">Receipt missing</small></li>
+      <li><span>Hotel Linden</span><em>$341.00</em><small class="bad">Over the $300 limit</small></li>
+      <li><span>Bistro Nord</span><em>$70.40</em><small class="bad">Possible duplicate</small></li>
+      <li><span>Paper &amp; Post</span><em>$20.79</em><small class="bad">Needs a category</small></li>
+    </ul>
+  </article>
+</section>
+
+<section class="how" id="how">
+  <h2>You stay in control</h2>
+  <ul>
+    <li><h3>Nothing goes out on its own</h3><p>The tools prepare drafts. A person checks them before anything is sent, booked or paid.</p></li>
+    <li><h3>You can see the reason</h3><p>Every ranked email and flagged expense says why. Missing details are pointed out, never guessed.</p></li>
+    <li><h3>Your information stays private</h3><p>These five tools run on one computer and don't send your files to an outside service.</p></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <h2>What takes up too much of your week?</h2>
+  <p>Tell me the task you'd most like to hand over, and we can start there.</p>
+  <ul>
+    <li><a href="mailto:kentrixedesigns@gmail.com"><small>Email</small>kentrixedesigns@gmail.com</a></li>
+    <li><a href="https://wa.me/639052446808"><small>WhatsApp</small>+63 905 244 6808</a></li>
+    <li><a href="https://t.me/+639052446808"><small>Telegram</small>+63 905 244 6808</a></li>
+    <li><a href="https://www.linkedin.com/in/kevinklydemata"><small>LinkedIn</small>linkedin.com/in/kevinklydemata</a></li>
+  </ul>
+</section>
+<footer>Kevin Klyde Mata. The code behind these examples is <a href="https://github.com/kenjitheslasher-sudo/ea-automation-portfolio">on GitHub</a>.</footer>
+</body>
+</html>
