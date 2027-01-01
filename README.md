@@ -2,7 +2,7 @@
 
 Five small tools for the work that fills an executive assistant's day: email, scheduling, briefings, meeting follow-up and expenses. Each one does the sorting and checking, then hands over a draft for a person to approve.
 
-Built by Kevin Klyde Mata.
+Built by Kevin Klyde Mata. **[Visit my website](https://kenjitheslasher-sudo.github.io/ea-automation-portfolio/)** to see my services, background and contact details.
 
 | The problem | The automation | See the result |
 |---|---|---|
