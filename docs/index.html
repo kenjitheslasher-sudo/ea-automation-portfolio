@@ -29,15 +29,13 @@ header{padding-top:16px;padding-bottom:36px}
 .btn{display:inline-block;padding:12px 22px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}.btn:hover{opacity:.85}
 .day{background:#006b40;color:#fff;padding-block:clamp(28px,4vw,48px)}
 .day h2{font-size:26px;margin-bottom:6px}.day>p{max-width:64ch}
-.rows{margin:24px 0 20px}
-.rows li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:center;padding:7px 0;border-top:1px solid #ffffff40}
-.rows small{display:block;font-size:14px;opacity:.9}
-.track{position:relative;height:30px}
-.track i{position:absolute;inset-block:0;border-radius:4px;background:#fff}
-.track .free{background:#ffffff38}.track .clash{background:#ffd84d}
-.scale{display:flex;justify-content:space-between;margin-left:246px;font-size:13px}
-.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 32px}
-.notes b{color:#ffd84d}
+.plan{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:center}.cal{position:relative;height:378px}
+.cal i{position:absolute;left:0;right:0;border-top:1px solid #ffffff40;font-style:normal;font-size:13px;line-height:1;padding-top:5px}
+.cal ul{position:absolute;inset:0 0 0 60px}
+.cal li{position:absolute;left:0;right:0;padding:3px 12px;border-radius:5px;background:#fff;color:#0b0b10;font-size:15px;line-height:1.3;overflow:hidden}
+.cal li span{font-size:14px;display:inline-block}.cal .clash{background:#ffd84d}.cal .free{background:#006b40;color:#fff;border:1px dashed #ffffff8c}.cal small{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notes{display:grid;gap:20px}
+.notes b{display:block;color:#ffd84d;font-size:19px}
 .job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 56px;padding:36px 0;border-top:1px solid var(--line)}
 .job:first-of-type{margin-top:28px}.job p{margin-top:12px;color:var(--soft)}
 .out{background:var(--mist);border-radius:8px;padding:8px 22px}
@@ -56,7 +54,7 @@ header{padding-top:16px;padding-bottom:36px}
 .contact li a{display:block;padding:14px 0;border-top:1px solid #ffffff59;text-decoration:none;font-size:19px;font-weight:500;overflow-wrap:anywhere}.contact li a:hover{text-decoration:underline}
 .contact small{display:block;font-size:14px;font-weight:400}
 footer{padding-block:24px;font-size:15px;color:var(--soft)}
-@media(max-width:640px){nav b{width:100%}.rows li{grid-template-columns:minmax(0,1fr);gap:6px}.track{height:20px}.scale{margin-left:0}.job,.about{grid-template-columns:minmax(0,1fr)}.out{padding-inline:16px}}
+@media(max-width:640px){.plan{grid-template-columns:minmax(0,1fr)}.cal li span{display:block}.cal li small{display:none}nav b{width:100%}.cal ul{left:50px}.cal li{padding-inline:8px;font-size:14px}.cal .clash span{font-size:13px}.job,.about{grid-template-columns:minmax(0,1fr)}.out{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -71,18 +69,22 @@ footer{padding-block:24px;font-size:15px;color:var(--soft)}
 <section class="day" aria-labelledby="day">
   <h2 id="day">A CEO's Tuesday, checked before it starts</h2>
   <p>My daily brief puts meetings, focus time and tasks on one page, and points out problems while there is still time to fix them. This is a sample day.</p>
-  <ul class="rows">
-    <li><span>Investor call<small>10:00–11:00, Zoom</small></span><span class="track"><i style="left:11.1%;width:11.1%"></i></span></li>
-    <li><span>Lease review<small>10:30–11:00, double-booked</small></span><span class="track"><i class="clash" style="left:16.7%;width:5.6%"></i></span></li>
-    <li><span>Lunch with Daniel Okafor<small>12:30–13:30, Harbor Grill</small></span><span class="track"><i style="left:38.9%;width:11.1%"></i></span></li>
-    <li><span>Site visit<small>13:45–14:45, Pier 9 Office</small></span><span class="track"><i class="clash" style="left:52.8%;width:11.1%"></i></span></li>
-    <li><span>Focus time<small>09:00, 11:00 and 14:45</small></span><span class="track"><i class="free" style="left:0;width:11.1%"></i><i class="free" style="left:22.2%;width:16.7%"></i><i class="free" style="left:63.9%;width:36.1%"></i></span></li>
-  </ul>
-  <div class="scale" aria-hidden="true"><span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span></div>
-  <div class="notes" style="margin-top:20px">
-    <p><b>Conflict:</b> the investor call overlaps the lease review.</p>
-    <p><b>Travel:</b> only 15 minutes to get from lunch to the site visit.</p>
-    <p><b>Overdue:</b> the Berlin hotel still needs confirming.</p>
+  <div class="plan">
+  <div class="cal"><div aria-hidden="true"><i style="top:0px">09:00</i><i style="top:54px">10:00</i><i style="top:108px">11:00</i><i style="top:162px">12:00</i><i style="top:216px">13:00</i><i style="top:270px">14:00</i><i style="top:324px">15:00</i></div>
+  <ul>
+    <li class="free" style="top:0px;height:51px"><b>Focus time</b> <span>09:00–10:00</span></li>
+    <li class="" style="top:54px;height:51px;right:51%"><b>Investor call</b> <span>10:00–11:00, Zoom</span><small>Have the Q4 revenue figures ready</small></li>
+    <li class="clash" style="top:81px;height:24px;left:51%"><b>Lease review</b> <span>10:30–11:00</span></li>
+    <li class="free" style="top:108px;height:78px"><b>Focus time</b> <span>11:00–12:30</span></li>
+    <li class="" style="top:189px;height:51px"><b>Lunch with Daniel Okafor</b> <span>12:30–13:30, Harbor Grill</span><small>Daniel asked for the board numbers</small></li>
+    <li class="clash" style="top:256.5px;height:51px"><b>Site visit</b> <span>13:45–14:45, Pier 9 Office</span><small>Only 15 minutes to travel from lunch</small></li>
+    <li class="free" style="top:310.5px;height:67.5px"><b>Focus time</b> <span>14:45, free until 18:00</span></li>
+  </ul></div>
+  <div class="notes">
+    <p><b>Double booking</b>The investor call overlaps the lease review.</p>
+    <p><b>Tight travel</b>There are 15 minutes to get from lunch to the site visit.</p>
+    <p><b>Overdue task</b>The Berlin hotel still needs confirming.</p>
+  </div>
   </div>
 </section>
 
