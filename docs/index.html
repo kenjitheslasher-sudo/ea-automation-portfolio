@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kevin Klyde Mata</title>
-<meta name="claude:search" content="A one-page portfolio website for Kevin Klyde Mata, who offers executive assistant and operations support to CEOs and business owners. It shows example results from five automations: a daily brief, inbox triage, meeting scheduling, meeting follow-up and expense checks, with contact links. White and green, with a timeline of a working day at the top. Also called a landing page or personal site.">
+<meta name="claude:search" content="A one-page portfolio website for Kevin Klyde Mata, who offers executive assistant and operations support to CEOs and business owners. It shows example results from five automations: a daily brief, inbox triage, meeting scheduling, meeting follow-up and expense checks, plus background, sample operations workspaces and contact links. White and green, with a timeline of a working day at the top. Also called a landing page or personal site.">
 <meta name="description" content="Executive assistant and operations support for CEOs and business owners, with working examples.">
 <meta property="og:title" content="Kevin Klyde Mata: executive assistant and operations support">
 <meta property="og:description" content="See how I handle a CEO's calendar, inbox, meetings and expenses, with working examples.">
@@ -43,6 +43,11 @@ header{padding-top:16px;padding-bottom:36px}
 .out{background:var(--mist);border-radius:8px;padding:8px 22px}
 .out li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}.out li:first-child{border:0}
 .out small{grid-column:1/-1;font-size:14px;color:var(--soft)}.out em{font-style:normal;font-weight:600;color:var(--mark)}.out .bad{color:var(--warn)}
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px}.about p{margin-top:16px;max-width:62ch}
+.facts li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.facts li:first-child{border:0}.facts b{font:500 44px/1 "Space Grotesk",sans-serif;color:var(--mark)}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 48px;margin-top:36px;grid-column:1/-1}.help h3{font-size:21px;margin-bottom:10px}.help li li{padding:8px 0;border-top:1px solid var(--line)}
+.bar{grid-column:1/-1;height:10px;border-radius:5px;background:var(--line);margin:4px 0}.bar i{display:block;height:100%;border-radius:5px;background:var(--green)}
+#operations{padding-top:0}
 .how{background:var(--mist)}
 .how ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px 48px;margin-top:28px}.how h3{font-size:21px;margin-bottom:8px}
 .contact{background:#006b40;color:#fff}.contact>p{max-width:56ch;margin:14px 0 28px;font-size:19px}
@@ -51,13 +56,13 @@ header{padding-top:16px;padding-bottom:36px}
 .contact li a{display:block;padding:14px 0;border-top:1px solid #ffffff59;text-decoration:none;font-size:19px;font-weight:500;overflow-wrap:anywhere}.contact li a:hover{text-decoration:underline}
 .contact small{display:block;font-size:14px;font-weight:400}
 footer{padding-block:24px;font-size:15px;color:var(--soft)}
-@media(max-width:640px){nav b{width:100%}.rows li{grid-template-columns:minmax(0,1fr);gap:6px}.track{height:20px}.scale{margin-left:0}.job{grid-template-columns:minmax(0,1fr)}.out{padding-inline:16px}}
+@media(max-width:640px){nav b{width:100%}.rows li{grid-template-columns:minmax(0,1fr);gap:6px}.track{height:20px}.scale{margin-left:0}.job,.about{grid-template-columns:minmax(0,1fr)}.out{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header>
-  <nav><b>Kevin Klyde Mata</b><a href="#examples">Examples</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
+  <nav><b>Kevin Klyde Mata</b><a href="#about">About</a><a href="#examples">Examples</a><a href="#operations">Operations</a><a href="#how">How I work</a><a href="#contact">Contact</a></nav>
   <h1>Executive assistant and operations support for CEOs and business owners</h1>
   <p class="lead">I organise calendars, inboxes, meetings and expenses, and build simple automations for the repetitive parts, so you can spend your time running the business.</p>
   <a class="btn" href="#contact">Talk to me</a>
@@ -81,7 +86,26 @@ footer{padding-block:24px;font-size:15px;color:var(--soft)}
   </div>
 </section>
 
-<section id="examples">
+<section class="about" id="about">
+  <div>
+    <h2>I bring structure to growing businesses</h2>
+    <p>I was the founding operations hire at SYNDEO Medical, a Belgian medtech startup. I built its HR, finance, supply chain, regulatory compliance and customer operations from scratch, and worked as a right hand to two CEOs.</p>
+    <p>Since then I have supported online business founders as an executive assistant and operations VA, including a trading educator and content creator, and two fitness studios in London.</p>
+    <p>I hold a degree from Ateneo de Davao University and a Mini-MBA from the European Institute of Leadership &amp; Management.</p>
+  </div>
+  <ul class="facts">
+    <li><b>4+</b><span>years building operations at a medtech startup</span></li>
+    <li><b>30+</b><span>quality management procedures co-authored</span></li>
+    <li><b>2</b><span>CEOs supported as their right hand</span></li>
+  </ul>
+  <ul class="help">
+    <li><h3>Executive support</h3><ul><li>Inbox, calendar and meetings</li><li>Daily and weekly founder briefs</li><li>Travel and events</li></ul></li>
+    <li><h3>Operations and projects</h3><ul><li>Project plans and timelines</li><li>Launches and campaigns, end to end</li><li>Reporting and KPI tracking</li></ul></li>
+    <li><h3>Systems and documentation</h3><ul><li>SOPs and knowledge bases</li><li>Workflow design and tool setup</li><li>Hiring and onboarding processes</li></ul></li>
+  </ul>
+</section>
+
+<section id="examples" style="background:var(--bg);padding-top:0">
   <h2>Four more jobs I can take off your desk</h2>
   <p style="margin-top:12px;max-width:62ch">Each example is a real result from a tool in this portfolio. The people, companies and figures are fictional.</p>
 
@@ -125,12 +149,48 @@ footer{padding-block:24px;font-size:15px;color:var(--soft)}
   </article>
 </section>
 
+<section id="operations">
+  <h2>How I run a business's operations</h2>
+  <p style="margin-top:12px;max-width:62ch">These come from sample workspaces I set up in Notion. The business and details are illustrative.</p>
+
+  <article class="job">
+    <div><h3>See every project at a glance</h3><p>Each project has an owner, a deadline and a next milestone. Anything due in 48 hours gets followed up, and you get a summary every Friday.</p></div>
+    <ul class="out">
+      <li><span>Client onboarding system</span><em>60% done</em><span class="bar"><i style="width:60%"></i></span><small>Due 29 January. Next: automated welcome sequence live</small></li>
+      <li><span>Spring course launch</span><em>35% done</em><span class="bar"><i style="width:35%"></i></span><small>Due 15 March. Next: sales page and emails approved</small></li>
+      <li><span>Podcast guest tour</span><em>10% done</em><span class="bar"><i style="width:10%"></i></span><small>Due 30 April. Next: 20 target shows shortlisted</small></li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Make decisions faster</h3><p>You get the options and a suggested answer, with a date to decide by. Most decisions then need only a yes or no.</p></div>
+    <ul class="out">
+      <li><span>Which onboarding tool to automate with</span><em>Approved</em><small>I recommended the existing email platform: no new cost, no extra login for clients</small></li>
+      <li><span>Cancel three unused subscriptions</span><em>Waiting for you</em><small>I recommend cancelling all three. None have been used in 60 days</small></li>
+      <li><span>Course price and early-bird offer</span><em>Waiting for you</em><small>I recommend a 72-hour early-bird price with a payment plan</small></li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div><h3>Stop explaining the same task twice</h3><p>Repeated work becomes a written procedure (SOP) that anyone on the team can follow. Each one has an owner and version, and is reviewed at least every 90 days.</p></div>
+    <ul class="out">
+      <li><span>New client onboarding</span><em>Approved</em><small>From signed agreement to first session booked, within 48 hours</small></li>
+      <li><span>Monthly finance close</span><em>Approved</em><small>Reconcile income and expenses, then send the KPI report</small></li>
+      <li><span>New team member onboarding</span><em>Approved</em><small>Access, training and a 30-60-90 day plan</small></li>
+      <li><span>Inbox triage</span><em>In review</em><small>What needs you, what is waiting, and what is handled</small></li>
+    </ul>
+  </article>
+</section>
+
 <section class="how" id="how">
-  <h2>You stay in control</h2>
+  <h2>What you can expect from me</h2>
   <ul>
-    <li><h3>Nothing goes out on its own</h3><p>The tools prepare drafts. A person checks them before anything is sent, booked or paid.</p></li>
-    <li><h3>You can see the reason</h3><p>Every ranked email and flagged expense says why. Missing details are pointed out, never guessed.</p></li>
-    <li><h3>Your information stays private</h3><p>These five tools run on one computer and don't send your files to an outside service.</p></li>
+    <li><h3>Clarity first</h3><p>Every task has an owner, a due date and a definition of done.</p></li>
+    <li><h3>Nothing slips quietly</h3><p>Overdue items are followed up the same day.</p></li>
+    <li><h3>Recommendations, not just questions</h3><p>I bring you options and a suggested answer.</p></li>
+    <li><h3>If it happens twice, it gets documented</h3><p>Processes live in the system, not in one person's head.</p></li>
+    <li><h3>You stay in control</h3><p>The automations prepare drafts. A person checks them before anything is sent, booked or paid.</p></li>
+    <li><h3>Your information stays private</h3><p>The automations on this page run on one computer and don't send your files to an outside service.</p></li>
   </ul>
 </section>
 
